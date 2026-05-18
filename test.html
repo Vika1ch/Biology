@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Тест</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Інтерактивний тест</h1>
+    <p>Перевір свої знання про клітину</p>
+</header>
+
+<nav>
+    <a href="index.html">Головна</a>
+    <a href="teoria.html">Теорія</a>
+    <a href="zadachi.html">Задачі</a>
+    <a href="test.html">Тест</a>
+    <a href="author.html">Про автора</a>
+</nav>
+
+<main>
+    <section class="card">
+        <h2>Тестові завдання</h2>
+        <form id="quiz">
+            <div class="question">
+                <p>1. Що є основною одиницею живих організмів?</p>
+                <label><input type="radio" name="q1" value="0"> Орган</label><br>
+                <label><input type="radio" name="q1" value="1"> Клітина</label><br>
+                <label><input type="radio" name="q1" value="0"> Тканина</label>
+            </div>
+
+            <div class="question">
+                <p>2. Яка органела керує процесами клітини?</p>
+                <label><input type="radio" name="q2" value="1"> Ядро</label><br>
+                <label><input type="radio" name="q2" value="0"> Вакуоля</label><br>
+                <label><input type="radio" name="q2" value="0"> Мембрана</label>
+            </div>
+
+            <div class="question">
+                <p>3. Де утворюється енергія?</p>
+                <label><input type="radio" name="q3" value="0"> У рибосомах</label><br>
+                <label><input type="radio" name="q3" value="1"> У мітохондріях</label><br>
+                <label><input type="radio" name="q3" value="0"> У хлоропластах</label>
+            </div>
+
+            <div class="question">
+                <p>4. Які клітини мають хлоропласти?</p>
+                <label><input type="radio" name="q4" value="1"> Рослинні</label><br>
+                <label><input type="radio" name="q4" value="0"> Тваринні</label><br>
+                <label><input type="radio" name="q4" value="0"> Усі клітини</label>
+            </div>
+
+            <div class="question">
+                <p>5. Яку функцію виконує рибосома?</p>
+                <label><input type="radio" name="q5" value="0"> Зберігає воду</label><br>
+                <label><input type="radio" name="q5" value="1"> Синтезує білки</label><br>
+                <label><input type="radio" name="q5" value="0"> Захищає клітину</label>
+            </div>
+
+            <button type="button" class="button" onclick="checkQuiz()">Перевірити результат</button>
+        </form>
+        <p id="result" class="result"></p>
+    </section>
+</main>
+
+<script>
+function checkQuiz() {
+    let score = 0;
+    let total = 5;
+    for (let i = 1; i <= total; i++) {
+        let answer = document.querySelector('input[name="q' + i + '"]:checked');
+        if (answer) {
+            score += Number(answer.value);
+        }
+    }
+    document.getElementById("result").innerHTML = "Ваш результат: " + score + " із " + total;
+}
+</script>
+
+
+<footer>
+    <p>Освітній сайт з біології | Тема: Будова та функції клітини</p>
+</footer>
+
+</body>
+</html>

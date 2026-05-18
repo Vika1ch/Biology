@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2fbf6;
+    color: #1f2d2a;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #2e8b57, #66bb6a);
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 38px;
+}
+
+header p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+nav {
+    background: #174d35;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    margin-bottom: 22px;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #207a4a;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+}
+
+.small-card {
+    background: #e9f8ef;
+    border-left: 6px solid #2e8b57;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 16px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #b8d8c4;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #d8f3dc;
+}
+
+.button {
+    display: inline-block;
+    background: #2e8b57;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.question {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f6fff8;
+    border-radius: 12px;
+}
+
+.result {
+    font-weight: bold;
+    font-size: 20px;
+    color: #174d35;
+}
+
+footer {
+    text-align: center;
+    background: #174d35;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+iframe {
+    width: 100%;
+    height: 360px;
+    border-radius: 16px;
+    border: none;
+}
